@@ -1,0 +1,1241 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Meddic - Hospital and Medical Clinic Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/askproject.net",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Form Newsletter",
+            "screenshot": "screenshots\/form-newsletter.jpg",
+            "source": "templates\/form-newsletter.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/form-newsletter\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Details",
+            "screenshot": "screenshots\/service-details.jpg",
+            "source": "templates\/service-details.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/service-details\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Form Appointment",
+            "screenshot": "screenshots\/form-appointment.jpg",
+            "source": "templates\/form-appointment.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/form-appointment\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Appointment",
+            "screenshot": "screenshots\/appointment.jpg",
+            "source": "templates\/appointment.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/appointment\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Testimonial",
+            "screenshot": "screenshots\/testimonial.jpg",
+            "source": "templates\/testimonial.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/testimonial\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Packages",
+            "screenshot": "screenshots\/packages.jpg",
+            "source": "templates\/packages.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/packages\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQs",
+            "screenshot": "screenshots\/faqs.jpg",
+            "source": "templates\/faqs.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Doctors",
+            "screenshot": "screenshots\/doctors.jpg",
+            "source": "templates\/doctors.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/doctors\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Doctor Detail",
+            "screenshot": "screenshots\/doctor-detail.jpg",
+            "source": "templates\/doctor-detail.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/doctor-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Form Contact",
+            "screenshot": "screenshots\/form-contact.jpg",
+            "source": "templates\/form-contact.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/form-contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/single-post\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/askproject.net\/meddic\/template-kit\/404-page\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Gum Elementor Addon",
+            "version": "1.2.26",
+            "file": "gum-elementor-addon\/gum-elementor-addon.php",
+            "author": "TemeGUM"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.6.0",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.16.4",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.9.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "logo_Asset-1-1.png",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/logo_Asset-1-1-800x284.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 15751,
+            "dimensions": [
+                1002,
+                356
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logoAsset-3.png",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/logoAsset-3-800x285.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 19360,
+            "dimensions": [
+                1001,
+                356
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "portrait-of-happy-doctor-at-hospital-corridor-CX3VSGM-1.png",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/portrait-of-happy-doctor-at-hospital-corridor-CX3VSGM-1-800x1000.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 231197,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-CX3VSGM"
+        },
+        {
+            "filename": "portrait-of-female-doctor-or-nurse-standing-in-hos-PL8M3GM-1.png",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/portrait-of-female-doctor-or-nurse-standing-in-hos-PL8M3GM-1-800x1000.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 206727,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PL8M3GM"
+        },
+        {
+            "filename": "portrait-of-young-woman-doctor-at-hospital-corrido-F8RCC4T-1.png",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/portrait-of-young-woman-doctor-at-hospital-corrido-F8RCC4T-1-800x1000.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 212043,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-F8RCC4T"
+        },
+        {
+            "filename": "group-of-doctors-standing-in-corridor-on-medical-c-5ZHEFZ3.png",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/group-of-doctors-standing-in-corridor-on-medical-c-5ZHEFZ3-800x1000.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 236905,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5ZHEFZ3"
+        },
+        {
+            "filename": "composite-collage-of-happy-diverse-multicultural-m1-756DLWY.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/composite-collage-of-happy-diverse-multicultural-m1-756DLWY-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonial.json",
+                    "name": "Testimonial"
+                },
+                {
+                    "source": "templates\/packages.json",
+                    "name": "Packages"
+                }
+            ],
+            "filesize": 76402,
+            "dimensions": [
+                862,
+                862
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-756DLWY"
+        },
+        {
+            "filename": "composite-collage-of-happy-diverse-multicultural-m2-756DLWY.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/composite-collage-of-happy-diverse-multicultural-m2-756DLWY-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonial.json",
+                    "name": "Testimonial"
+                },
+                {
+                    "source": "templates\/packages.json",
+                    "name": "Packages"
+                }
+            ],
+            "filesize": 72344,
+            "dimensions": [
+                856,
+                856
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-756DLWY"
+        },
+        {
+            "filename": "composite-collage-of-happy-diverse-multicultural-m3-756DLWY.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/composite-collage-of-happy-diverse-multicultural-m3-756DLWY-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/testimonial.json",
+                    "name": "Testimonial"
+                },
+                {
+                    "source": "templates\/packages.json",
+                    "name": "Packages"
+                }
+            ],
+            "filesize": 69924,
+            "dimensions": [
+                864,
+                864
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-756DLWY"
+        },
+        {
+            "filename": "composite-collage-of-happy-diverse-multicultural-m4-756DLWY.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/09\/composite-collage-of-happy-diverse-multicultural-m4-756DLWY-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/testimonial.json",
+                    "name": "Testimonial"
+                }
+            ],
+            "filesize": 77709,
+            "dimensions": [
+                860,
+                860
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-756DLWY"
+        },
+        {
+            "filename": "portrait-of-young-woman-doctor-at-hospital-corrido-SGSBYGP.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/portrait-of-young-woman-doctor-at-hospital-corrido-SGSBYGP-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 125409,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-SGSBYGP"
+        },
+        {
+            "filename": "doctors-discussing-something-at-hospital-corridor-5HAKCZZ.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/doctors-discussing-something-at-hospital-corridor-5HAKCZZ-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 149922,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5HAKCZZ"
+        },
+        {
+            "filename": "icon1.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/icon1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 106865,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon2.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/icon2-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 103562,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon4.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/icon4-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 124098,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon6.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/icon6-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 111659,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon9.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/icon9-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 105559,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon5.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/icon5-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 110313,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "young-multiracial-doctor-sitting-at-reception-and-GCCHF87.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/young-multiracial-doctor-sitting-at-reception-and-GCCHF87-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 146583,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GCCHF87"
+        },
+        {
+            "filename": "team-of-doctors-meeting-at-hospital-corridor-7E49QRN.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/team-of-doctors-meeting-at-hospital-corridor-7E49QRN-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                }
+            ],
+            "filesize": 137892,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-7E49QRN"
+        },
+        {
+            "filename": "portrait-of-young-multiracial-doctor-sitting-at-re-XGVTY4V.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/portrait-of-young-multiracial-doctor-sitting-at-re-XGVTY4V-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                },
+                {
+                    "source": "templates\/doctor-detail.json",
+                    "name": "Doctor Detail"
+                }
+            ],
+            "filesize": 170901,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-XGVTY4V"
+        },
+        {
+            "filename": "group-of-doctors-standing-in-corridor-on-medical-c-5NQGMQB.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/group-of-doctors-standing-in-corridor-on-medical-c-5NQGMQB-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                }
+            ],
+            "filesize": 138914,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5NQGMQB"
+        },
+        {
+            "filename": "portrait-of-young-woman-doctor-at-hospital-corrido2-F8RCC4T.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/portrait-of-young-woman-doctor-at-hospital-corrido2-F8RCC4T-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                }
+            ],
+            "filesize": 100579,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-F8RCC4T"
+        },
+        {
+            "filename": "portrait-of-happy-doctor-at-hospital-corridor2-CX3VSGM.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/portrait-of-happy-doctor-at-hospital-corridor2-CX3VSGM-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                }
+            ],
+            "filesize": 103389,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-CX3VSGM"
+        },
+        {
+            "filename": "portrait-of-female-doctor-or-nurse-standing-in-hos-J37Z55D.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/portrait-of-female-doctor-or-nurse-standing-in-hos-J37Z55D-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                }
+            ],
+            "filesize": 122705,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-J37Z55D"
+        },
+        {
+            "filename": "team-of-doctors-discussing-something-at-hospital-c-FHAY6CS.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/team-of-doctors-discussing-something-at-hospital-c-FHAY6CS-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/packages.json",
+                    "name": "Packages"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 166024,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-FHAY6CS"
+        },
+        {
+            "filename": "team-of-doctors-discussing-something-at-hospital-c-R4CXPW7.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/team-of-doctors-discussing-something-at-hospital-c-R4CXPW7-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 166985,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-R4CXPW7"
+        },
+        {
+            "filename": "young-doctor-playing-with-his-little-patient-at-pe-RPUDRLK.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/young-doctor-playing-with-his-little-patient-at-pe-RPUDRLK-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 168050,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-RPUDRLK"
+        },
+        {
+            "filename": "young-nurse-talking-with-senior-patients-at-hospit-6R4RYTN.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/young-nurse-talking-with-senior-patients-at-hospit-6R4RYTN-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 215775,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6R4RYTN"
+        },
+        {
+            "filename": "group-of-doctors-standing-on-staircase-talking-TJUQK74.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/group-of-doctors-standing-on-staircase-talking-TJUQK74-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                }
+            ],
+            "filesize": 226093,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-TJUQK74"
+        },
+        {
+            "filename": "doctors-standing-in-hospital-room-examining-an-x-3YR38KL.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/doctors-standing-in-hospital-room-examining-an-x-3YR38KL-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                }
+            ],
+            "filesize": 175516,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3YR38KL"
+        },
+        {
+            "filename": "young-doctor-talking-at-hospital-reception-with-he-G94DHCX.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/young-doctor-talking-at-hospital-reception-with-he-G94DHCX-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                }
+            ],
+            "filesize": 152902,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-G94DHCX"
+        },
+        {
+            "filename": "young-doctor-taking-care-of-little-girl-in-hospita-LNMRFAV.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/young-doctor-taking-care-of-little-girl-in-hospita-LNMRFAV-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonial.json",
+                    "name": "Testimonial"
+                }
+            ],
+            "filesize": 157235,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-LNMRFAV"
+        },
+        {
+            "filename": "group-of-doctors-looking-at-x-ray-on-medical-confe-VMTRSYD.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/group-of-doctors-looking-at-x-ray-on-medical-confe-VMTRSYD-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/packages.json",
+                    "name": "Packages"
+                }
+            ],
+            "filesize": 235362,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-VMTRSYD"
+        },
+        {
+            "filename": "young-multiracial-doctor-having-fun-with-little-gi-G6P6LCJ.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/young-multiracial-doctor-having-fun-with-little-gi-G6P6LCJ-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 229290,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-G6P6LCJ"
+        },
+        {
+            "filename": "group-of-doctors-standing-in-hospital-on-medical-c-PXG2Z2J.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/group-of-doctors-standing-in-hospital-on-medical-c-PXG2Z2J-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                },
+                {
+                    "source": "templates\/doctor-detail.json",
+                    "name": "Doctor Detail"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 223489,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PXG2Z2J"
+        },
+        {
+            "filename": "portrait-of-young-woman-doctor-with-rescuers-in-ba2-FLP5ZUQ.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/portrait-of-young-woman-doctor-with-rescuers-in-ba2-FLP5ZUQ-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                }
+            ],
+            "filesize": 125934,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-FLP5ZUQ"
+        },
+        {
+            "filename": "group-of-doctors-on-conference-medical-team-sitti-HHUBV78.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/group-of-doctors-on-conference-medical-team-sitti-HHUBV78-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                },
+                {
+                    "source": "templates\/doctor-detail.json",
+                    "name": "Doctor Detail"
+                }
+            ],
+            "filesize": 133026,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-HHUBV78"
+        },
+        {
+            "filename": "group-of-doctors-standing-in-corridor-on-medical-c2-5NQGMQB.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/group-of-doctors-standing-in-corridor-on-medical-c2-5NQGMQB-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                }
+            ],
+            "filesize": 109107,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5NQGMQB"
+        },
+        {
+            "filename": "senior-doctor-with-smartwatch-in-office-P6PMM7R.jpg",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/senior-doctor-with-smartwatch-in-office-P6PMM7R-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/doctors.json",
+                    "name": "Doctors"
+                }
+            ],
+            "filesize": 135954,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P6PMM7R"
+        },
+        {
+            "filename": "404_Asset-5.png",
+            "thumbnail_url": "http:\/\/askproject.net\/meddic\/wp-content\/uploads\/sites\/156\/2023\/10\/404_Asset-5-800x329.png",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 16578,
+            "dimensions": [
+                1009,
+                415
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}
